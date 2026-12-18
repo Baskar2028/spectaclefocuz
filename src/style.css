@@ -369,7 +369,7 @@ footer {
   align-items: center;
   padding: 65px 74px 50px;
   gap: 24px;
-  border-top: 1px solid #e6e1db;
+  border-top: 1px solid #dedfe1;
 }
 .channels,
 footer nav {
@@ -818,8 +818,8 @@ figcaption p {
 }
 footer {
   display: block;
-  background: #22221f;
-  color: #faf9f6;
+  background: #f6f6f5;
+  color: #282a2d;
   padding: 76px max(7%, 82px) 28px;
   font-size: 13px;
 }
@@ -859,15 +859,15 @@ footer {
   grid-template-columns: 1fr 1fr;
   gap: 10px 3vw;
 }
-.directory a,
-.place,
+footer .directory a,
+footer .place,
 .footbase nav a,
 .foot > div:last-child a {
-  color: #d6d2c9;
+  color: #50545a;
 }
 footer a:hover,
-.social button:hover {
-  color: #d4b797;
+footer .social button:hover {
+  color: #111214;
 }
 .place {
   display: flex;
@@ -876,12 +876,12 @@ footer a:hover,
 }
 .footbase {
   margin-top: 58px;
-  border-top: 1px solid #ffffff2b;
+  border-top: 1px solid #d7d9dc;
   align-items: center;
   padding-top: 20px;
 }
 footer small {
-  color: #c3bfb5;
+  color: #62666b;
 }
 @media (min-width: 761px) and (max-width: 1000px) {
   header nav {
@@ -1013,12 +1013,12 @@ header.overlay .dropdown .row {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  color: #d6d2c9;
+  color: #50545a;
   font-weight: 400;
   white-space: nowrap;
 }
 .studio-link:hover {
-  color: #d4b797;
+  color: #111214;
 }
 .about {
   width: min(88%, 1160px);
