@@ -1,0 +1,9 @@
+node_modules/
+.env*
+!.env.example
+/txt.txt
+
+/dist/
+/.aws/
+/.codex/
+/.agents/
